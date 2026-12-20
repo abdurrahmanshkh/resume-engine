@@ -1,3 +1,5 @@
 node_modules
 .resume-engine
 output
+input
+.env
