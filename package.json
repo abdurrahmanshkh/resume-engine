@@ -1,0 +1,24 @@
+{
+  "name": "resume-engine",
+  "version": "1.0.0",
+  "description": "Hybrid code + Gemini (free-tier friendly) engine that turns old resume PDFs and/or free-form context into an ATS-friendly one-page resume PDF",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "resume-engine": "bin/resume-engine.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "pretest": "node test/fixtures/make.js",
+    "test": "node --test test/*.test.js",
+    "estimate": "node bin/resume-engine.js --estimate"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "pdfjs-dist": "^6.5.438",
+    "pdfkit": "^0.21.0"
+  }
+}
